@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos y MLflow
+data/
+*.csv
+mlruns/
+mlflow.db
